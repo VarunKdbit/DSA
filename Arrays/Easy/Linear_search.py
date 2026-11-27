@@ -7,3 +7,5 @@ for i in range (1, len(nums)) :
         largest=nums[i]
 print(largest)
 
+# Time Complexity : O(n)
+# Space Complexity : O(1)
