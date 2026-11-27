@@ -28,4 +28,7 @@ print(Run_sum(nums))
 # Space Complexity : O(1)
 
 
+# LeetCode 1480
+
+
 
